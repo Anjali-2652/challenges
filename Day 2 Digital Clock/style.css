@@ -1,23 +1,23 @@
-/* style.css */
-body {
-  background-color: #1e1e2f;
-  color: #fff;
-  font-family: 'Poppins', sans-serif;
+body{
+  background-color: rgba(4, 1, 14, 0.966);
   display: flex;
-  justify-content: center;
-  align-items: center;
+  justify-content:center;
+  align-items:center;
   height: 100vh;
-  margin: 0;
+  font-family: 'Courier New', Courier, monospace;
+
 }
-.clock-container {
+.container{
   text-align: center;
 }
-.clock {
+h1{
+  color: white;
+  font-size:5rem;
+}
+.clock{
+  color:black;
   font-size: 4rem;
-  margin-top: 20px;
-  letter-spacing: 2px;
-  background: #111;
-  padding: 20px 40px;
-  border-radius: 12px;
-  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+  background-color: white;
+  border-radius: 10px;
+
 }
